@@ -1,6 +1,4 @@
 pipeline {
-    agent { label 'windows' }
-
     stages {
         stage('Clone') {
             steps {
